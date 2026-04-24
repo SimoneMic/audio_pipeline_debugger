@@ -1,0 +1,12 @@
+{
+  "ports": {
+    "mic": "/vad/speech_start_timestamp:o",
+    "vad": "/vad/audio:o",
+    "transcriber": "/speechTranscription_nws/text:o",
+    "synth": "/speechSynthesizer_nws/sound:o"
+  },
+  "poll_ms": 5.0,
+  "auto_connect": true,
+  "time_source": "local",
+  "fallback_to_local_on_missing_stamp": true
+}
